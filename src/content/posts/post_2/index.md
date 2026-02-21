@@ -1,7 +1,7 @@
 ---
 title: My Change in Music Taste
 published: 2026-02-21
-description: It's more than just music
+description: It's more than just about music
 image: ./cover.png
 tags: [Music, Interest, Yap]
 category: Yap
